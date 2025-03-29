@@ -702,5 +702,7 @@ PRODUCT_COPY_FILES += \
     vendor/sony/akatsuki/proprietary/vendor/lib64/vendor.qti.hardware.qdutils_disp@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib64/vendor.qti.hardware.qdutils_disp@1.0.so
 
 PRODUCT_PACKAGES += \
+    HotwordEnrollmentOKGoogleWCD9340 \
+    HotwordEnrollmentXGoogleWCD9340 \
     android.hardware.gnss@2.0-service-qti \
     vendor.qti.gnss@3.0-service
